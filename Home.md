@@ -306,24 +306,68 @@ Cliente	Usuário da máquina de vender bilhetes.
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
 
 # Tabela 1. Defeitos de requisitos [Shull 1998].
-Tipos de Defeito 	Descrição 
-Omissão 	Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software. 
-Ambiguidade 	Ocorre quando uma determinada informação não é bem definida, permitindo assim uma interpretação subjetiva, que pode levar a múltiplas interpretações. 
-Fato incorreto 	Informações dos artefatos do sistema que são contraditórias com o conhecimento que se tem do domínio da aplicação. 
-Inconsistência 	Ocorre quando duas ou mais informações são contraditórias entre si. 
-Informação estranha 	Informação desnecessária incluída nos requisitos do software que esta sendo desenvolvido 
-
+<table>  
+<tr>
+    <th>Tipos de Defeito </th>
+    <th> Descrição </th>
+  </tr>
+  <tr>
+    <td>Omissão </td>
+    <td>Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software. </td>
+  </tr>
+  <tr>
+    <td>Ambiguidade </td>
+    <td>Ocorre quando uma determinada informação não é bem definida, permitindo assim uma interpretação subjetiva, que pode levar a múltiplas interpretações. </td>
+  </tr>
+  <tr>
+    <td>Fato incorreto </td>
+    <td>Informações dos artefatos do sistema que são contraditórias com o conhecimento que se tem do domínio da aplicação. </td>
+  </tr>
+  <tr>
+    <td>Inconsistência </td>
+    <td>Ocorre quando duas ou mais informações são contraditórias entre si. </td>
+  </tr>
+  <tr>
+    <td>Informação estranha </td>
+    <td>Informação desnecessária incluída nos requisitos do software que esta sendo desenvolvido </td>
+  </tr>
+</table>
 ## Tabela 2. Defeitos de código [Jones 2009].
-Tipos de Defeito 	Descrição 
-Comissão 	Ocorre quando existe algum segmento de código que foi implementado incorretamente, i.e., cuja implementação é diferente do que foi especificado. 
-Inicialização 	Ocorre quando se tenta acessar uma variável que não foi inicializada. 
-Computação 	Similar ao defeito de comissão; ocorre quando um valor é definido erroneamente para uma variável. 
-Desempenho 	Algumas rotinas executam comandos ou laços (loops) desnecessários. 
-Controle 	Ocorre quando um comando de desvio condicional é usado de forma incorreta. 
-Excesso 	Existem trechos de código irrelevantes e desnecessários. 
-Dados 	Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz). 
 
-
+<table>  
+<tr>
+    <th>Tipos de Defeito </th>
+    <th> Descrição </th>
+  </tr>
+  <tr>
+    <td>Comissão</td>
+    <td>Ocorre quando existe algum segmento de código que foi implementado incorretamente, i.e., cuja implementação é diferente do que foi especificado.  </td>
+  </tr>
+  <tr>
+    <td>Inicialização </td>
+    <td>Ocorre quando se tenta acessar uma variável que não foi inicializada.  </td>
+  </tr>
+  <tr>
+    <td>Computação  </td>
+    <td>Similar ao defeito de comissão; ocorre quando um valor é definido erroneamente para uma variável. </td>
+  </tr>
+  <tr>
+    <td>Desempenho </td>
+    <td>Algumas rotinas executam comandos ou laços (loops) desnecessários. </td>
+  </tr>
+  <tr>
+    <td>Controle </td>
+    <td>Ocorre quando um comando de desvio condicional é usado de forma incorreta.  </td>
+  </tr>
+  <tr>
+    <td>Excesso  </td>
+    <td>Existem trechos de código irrelevantes e desnecessários.  </td>
+  </tr>
+<tr>
+    <td>Dados </td>
+    <td>Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz). </td>
+  </tr>
+</table> 	
 # 4	Referências
 
 Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
