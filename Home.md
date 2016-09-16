@@ -11,7 +11,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 
 ## 1.2	Diagrama dos Casos de Uso
 
-<img src='img1.png' border='0' alt='postimage'/>
+<img src='https://github.com/NickBabo/Source-Code-Inspection/blob/master/img%201.png' border='0' alt='postimage'/>
 
 ## 1.3	Especificação dos Casos de Uso
 
