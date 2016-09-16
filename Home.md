@@ -269,7 +269,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 ## 1.4	Protótipos
 ## 1.4.1	Tela principal
 
-<img src='https://github.com/NickBabo/Source-Code-Inspection/blob/master/img%201.png' border='0'/>
+<img src='https://github.com/NickBabo/Source-Code-Inspection/blob/master/img8.PNG' border='0'/>
 
  
 
