@@ -275,28 +275,27 @@ Cliente	Usuário da máquina de vender bilhetes.
 # 2	Projeto Orientado a Objetos
 
 ## 2.1	Diagrama de Classes Principal
-<a href='https://postimg.org/image/4lf26d24t/' target='_blank'><img src='https://s22.postimg.org/4lf26d24t/img3.png' border='0' alt="img3"/></a><br/><br/>
+<img src='https://github.com/NickBabo/Source-Code-Inspection/blob/master/img3.png' border='0' alt="img3"/><br/><br/>
 
  
 
 
 ## 2.2	Diagrama de Classes de interação
-<a href='https://postimg.org/image/3kjeuzaj1/' target='_blank'><img src='https://s22.postimg.org/3kjeuzaj1/img4.png' border='0' alt="img4"/></a><br/><br/>
+<img src='https://github.com/NickBabo/Source-Code-Inspection/blob/master/img4.png' border='0' alt="img4"/><br/><br/>
 
 
  
 ## 2.3	Diagrama de Seqüência – Inserir dinheiro
 
- <a href='https://postimg.org/image/rpk4coutp/' target='_blank'><img src='https://s22.postimg.org/rpk4coutp/img5.png' border='0' alt="img5"/></a><br/><br/>
+ <img src='https://github.com/NickBabo/Source-Code-Inspection/blob/master/img5.png' border='0' alt="img5"/><br/><br/>
 
 
 ## 2.4	Diagrama de Seqüência – Solicitar bilhete
-<a href='https://postimg.org/image/nt7kx1cct/' target='_blank'><img src='https://s14.postimg.org/nt7kx1cct/img7.png' border='0' alt='postimage'/></a>
+<img src='https://github.com/NickBabo/Source-Code-Inspection/blob/master/img7.png' border='0' alt='postimage'/>
  
 
 ## 2.5	Diagrama de Seqüência – Solicitar troco
-<a href='https://postimg.org/image/3zuonzwgd/' target='_blank'><img src='https://s22.postimg.org/3zuonzwgd/img6.png' border='0' alt="img6"/></a><br/><br/>
- 
+<img src='https://github.com/NickBabo/Source-Code-Inspection/blob/master/img6.png' border='0' alt="img6"/><br/><br/>
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
