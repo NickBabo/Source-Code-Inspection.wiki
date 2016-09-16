@@ -266,6 +266,7 @@ Cliente	Usuário da máquina de vender bilhetes.
     <td>3. O sistema informa o saldo atual. Caso de Uso é encerrado.</td>
 </tr>
 	</table>
+</table>
 ## 1.4	Protótipos
 ## 1.4.1	Tela principal
 
