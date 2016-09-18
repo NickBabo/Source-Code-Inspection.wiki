@@ -79,12 +79,13 @@ Cliente	Usuário da máquina de vender bilhetes.
 </tr>
 <tr>
     <td> </td>
-    <td>4. O Sistema adiciona o valor ao saldo disponível.
+    <td>
+5. O Sistema informa que a nota de papel-moeda foi aceita.
 	 </td>
 </tr>
 <tr>
     <td> </td>
-    <td>5. O Sistema informa que a nota de papel-moeda foi aceita.
+    <td>4. O Sistema adiciona o valor ao saldo disponível.
 	 </td>
 </tr>
 <tr>
