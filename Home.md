@@ -115,7 +115,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 </tr>
 <tr>
     <td></td>
-    <td>4. Volta ao passo 6 do Fluxo Principal.</td>
+    <td>4. Volta ao passo 1 do Fluxo Principal.</td>
 </tr>
 </table>
 
