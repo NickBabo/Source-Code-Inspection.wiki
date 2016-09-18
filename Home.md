@@ -146,7 +146,7 @@ Cliente	Usuário da máquina de vender bilhetes.
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td>N/D</td>
+    <td>Saldo disponível na máquina</td>
   </tr>
   <tr>
     <td>Pós-condição</td>
@@ -197,7 +197,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 </tr>
 
 </table>
-## 1.3.2	CSU03 – Solicitar troco
+## 1.3.3	CSU03 – Solicitar troco
 
 <table>
 <tr>
@@ -226,7 +226,7 @@ Cliente	Usuário da máquina de vender bilhetes.
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td>Saldo disponível na máquina</td>
+    <td>N/D</td>
   </tr>
   <tr>
     <td>Pós-condição</td>
