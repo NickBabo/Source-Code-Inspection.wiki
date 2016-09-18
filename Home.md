@@ -226,7 +226,7 @@ Cliente	Usuário da máquina de vender bilhetes.
   </tr>
   <tr>
     <td>Pré-Condições</td>
-    <td>N/D</td>
+    <td>Saldo disponível na máquina</td>
   </tr>
   <tr>
     <td>Pós-condição</td>
